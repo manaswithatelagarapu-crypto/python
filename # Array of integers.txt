@@ -1,0 +1,9 @@
+# Array of integers
+array [10,20,30,40,50]
+print("first element :,"array[0])
+print ("last element" :,"array[-1]
+print("elements from index 2 to5:",array[2:6])
+array =[10,20,30,40,50,60]
+print every second element :",array[::2]
+array[10,20,30,40,50,60]
+print every second element:",array[:2]
